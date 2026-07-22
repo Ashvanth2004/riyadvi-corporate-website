@@ -1,0 +1,155 @@
+export const services = [
+  {
+    slug: 'web-development',
+    title: 'Web Development',
+    shortTitle: 'Web Development',
+    description: 'High-converting websites and digital platforms tailored for modern growth.',
+    problem: 'Businesses often need a website that looks premium but also converts leads and performs under pressure.',
+    solution: 'We combine strategy, UX, and engineering to build fast, SEO-ready experiences that reflect your brand and support your commercial goals.',
+    features: ['SEO-ready architecture', 'Performance tuning', 'CMS integration', 'Conversion-focused design'],
+    useCases: ['Startups', 'SaaS products', 'Service brands', 'B2B companies'],
+    stack: ['Next.js', 'React', 'Tailwind CSS', 'Headless CMS'],
+  },
+  {
+    slug: 'app-development',
+    title: 'App Development',
+    shortTitle: 'App Development',
+    description: 'Custom mobile and web applications designed to solve real operational challenges.',
+    problem: 'Teams need reliable software that moves faster than manual processes and scales with growth.',
+    solution: 'We design and build intuitive apps with thoughtful product flows, secure architecture, and clear implementation roadmaps.',
+    features: ['Product discovery', 'Cross-platform delivery', 'Secure backends', 'Product analytics'],
+    useCases: ['Internal tools', 'Marketplace apps', 'Customer portals', 'Operations platforms'],
+    stack: ['React Native', 'Node.js', 'PostgreSQL', 'AWS'],
+  },
+  {
+    slug: 'digital-marketing',
+    title: 'Digital Marketing',
+    shortTitle: 'Digital Marketing',
+    description: 'Growth systems that connect brand strategy, campaigns, and conversion data.',
+    problem: 'Marketing spend often lacks direction when strategy, content, and funnel performance are disconnected.',
+    solution: 'We build integrated campaigns with messaging, landing pages, analytics, and automation that support measurable lead generation.',
+    features: ['Performance campaigns', 'Landing page strategy', 'CRM automation', 'Reporting dashboards'],
+    useCases: ['B2B lead generation', 'E-commerce growth', 'Brand launches', 'Demand generation'],
+    stack: ['Meta Ads', 'Google Analytics', 'Mailchimp', 'HubSpot'],
+  },
+  {
+    slug: 'ar-vr',
+    title: 'AR/VR',
+    shortTitle: 'AR/VR',
+    description: 'Immersive product experiences for retail, education, and enterprise storytelling.',
+    problem: 'Traditional demos can feel flat when the product experience needs to feel memorable and interactive.',
+    solution: 'We create immersive digital experiences designed to improve understanding, engagement, and product confidence.',
+    features: ['Immersive demos', 'Interactive prototypes', 'Spatial UI', 'Device-ready builds'],
+    useCases: ['Retail experiences', 'Training modules', 'Product showcases', 'Events'],
+    stack: ['Unity', 'Three.js', 'WebXR', 'Blender'],
+  },
+  {
+    slug: '3d-modeling',
+    title: '3D Modeling',
+    shortTitle: '3D Modeling',
+    description: 'Premium visual assets and interactive 3D content for modern digital products.',
+    problem: 'Brands need visuals that feel cutting-edge without slowing down product delivery.',
+    solution: 'We produce polished 3D assets and lightweight scenes that elevate product storytelling and digital presentation.',
+    features: ['Asset creation', 'Real-time rendering', 'Brand-aligned visuals', 'Interactive scenes'],
+    useCases: ['Product marketing', 'E-commerce', 'Web experiences', 'Pitch decks'],
+    stack: ['Blender', 'Three.js', 'Figma', 'Substance'],
+  },
+  {
+    slug: 'ui-ux-design',
+    title: 'UI/UX Design',
+    shortTitle: 'UI/UX Design',
+    description: 'Thoughtful interface systems that help users feel confident from the first click.',
+    problem: 'Products often lose momentum when interfaces are visually strong but confusing to use.',
+    solution: 'We translate business goals into intuitive experiences with clear journeys, prototypes, and scalable design systems.',
+    features: ['Wireframes', 'Design systems', 'Prototype testing', 'Accessibility'],
+    useCases: ['SaaS dashboards', 'E-commerce', 'Mobile apps', 'B2B platforms'],
+    stack: ['Figma', 'Framer', 'Design systems', 'User testing'],
+  },
+];
+
+export const projects = [
+  {
+    slug: 'luxe-finance',
+    title: 'Luxe Finance',
+    client: 'Luxe Finance',
+    summary: 'A premium digital experience and lead generation platform for a fast-growing wealth advisory firm.',
+    problem: 'The client needed a more credible online presence alongside a faster path to qualified consultations.',
+    solution: 'We rebuilt the site with a refined narrative, lead-focused conversion flow, and a content architecture that supported thought leadership.',
+    result: 'Consultation bookings increased by 38% within the first two months.',
+    tools: ['Next.js', 'Tailwind CSS', 'Framer Motion', 'HubSpot'],
+  },
+  {
+    slug: 'northstar-ops',
+    title: 'Northstar Ops',
+    client: 'Northstar Ops',
+    summary: 'An operations dashboard and client portal for a service-heavy organization.',
+    problem: 'Manual coordination across teams created delays and made reporting difficult.',
+    solution: 'We launched a centralized dashboard with custom workflows, progress tracking, and role-based access.',
+    result: 'Operational turnaround time improved by 47% and customer satisfaction rose sharply.',
+    tools: ['React', 'Node.js', 'PostgreSQL', 'AWS'],
+  },
+  {
+    slug: 'aurelia-health',
+    title: 'Aurelia Health',
+    client: 'Aurelia Health',
+    summary: 'A patient-first digital experience with secure onboarding and appointment optimization.',
+    problem: 'The organization needed a cleaner experience for booking, communication, and onboarding.',
+    solution: 'We created a calmer digital experience with guided steps, rich content, and seamless scheduling integration.',
+    result: 'Onboarding completion improved by 29% and support requests decreased.',
+    tools: ['React', 'Figma', 'Stripe', 'Supabase'],
+  },
+];
+
+export const testimonials = [
+  {
+    quote: 'They understood our business goals instantly and translated them into a product experience that looked exceptional and performed beyond expectations.',
+    name: 'Lina Hassan',
+    title: 'Founder, Northstar Labs',
+  },
+  {
+    quote: 'The team was strategic, calm, and incredibly sharp. Every milestone felt considered and every detail was intentional.',
+    name: 'Daniel Brooks',
+    title: 'COO, Meridian AI',
+  },
+];
+
+export const blogPosts = [
+  {
+    slug: 'building-for-velocity',
+    title: 'Building for velocity without sacrificing quality',
+    excerpt: 'The operating principles behind high-performance product launches and sustained delivery.',
+    category: 'Product Strategy',
+    tags: ['Planning', 'Product', 'Delivery'],
+  },
+  {
+    slug: 'ai-in-product-teams',
+    title: 'How AI is reshaping product teams in 2026',
+    excerpt: 'Practical ways to adopt automation without losing the human edge in product development.',
+    category: 'Innovation',
+    tags: ['AI', 'Automation', 'Operations'],
+  },
+];
+
+export const careers = [
+  {
+    title: 'Senior Product Engineer',
+    department: 'Engineering',
+    designation: 'Full Stack',
+    location: 'Remote · Global',
+    type: 'Full-time',
+  },
+  {
+    title: 'Design Systems Specialist',
+    department: 'Design',
+    designation: 'Lead',
+    location: 'Hybrid · London',
+    type: 'Contract',
+  },
+  {
+    title: 'Growth Strategy Lead',
+    department: 'Strategy',
+    designation: 'Senior',
+    location: 'Remote · US',
+    type: 'Full-time',
+  },
+];
